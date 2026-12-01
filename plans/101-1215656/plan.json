@@ -1,7 +1,7 @@
 {
  "pl_number": "101-1215656",
  "pl_name": "בני בתירא 7-9 התחדשות עירונית",
- "station_desc": "הפקדה להתנגדויות/השגות",
+ "station_desc": "הכרעה בהתנגדויות / אישור",
  "internet_short_status": "בתהליך הפקדה",
  "entity_subtype_desc": "תכנית מתאר מקומית",
  "receiving_date": "2024-03-03",
@@ -23,5 +23,5 @@
  "land_status_date": "2026-09-06",
  "land_plan_id": 1057167,
  "deadline_source_note": "max(iplan, land.gov.il) publication + 60d",
- "advisory_urgent": true
+ "advisory_urgent": false
 }
