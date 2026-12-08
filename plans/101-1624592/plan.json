@@ -1,0 +1,23 @@
+{
+ "pl_number": "101-1624592",
+ "pl_name": "הקמת מבנה משולב למגורים, מסחר וציבור | שד' יעקב פת, ירושלים",
+ "station_desc": "בבדיקה תכנונית",
+ "internet_short_status": "קיום תנאי סף",
+ "entity_subtype_desc": "תכנית מתאר מקומית",
+ "receiving_date": "2026-10-11",
+ "open_date": "",
+ "date_saf": "2026-12-03",
+ "depositing_date": "",
+ "pl_last_deposit_date": "",
+ "pl_date_advertise": "",
+ "pl_date_8_approval": "",
+ "objection_deadline_derived_60d_from_publication": "",
+ "pl_area_dunam": 0.551,
+ "intersection_dunam": 0.6,
+ "inside_flag": "inside",
+ "mavat_url": "https://mavat.iplan.gov.il/SV4/1/1005558048/310",
+ "mp_id": 1005558048.0,
+ "jurstiction_area_name": "ירושלים",
+ "last_update_date": "2026-12-03",
+ "advisory_urgent": false
+}
