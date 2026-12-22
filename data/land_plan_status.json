@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-24",
+ "generated": "2026-12-22",
  "source": "Israel Land Authority TabaSearch public API",
  "plans": {
   "101-0049056": {
@@ -933,6 +933,13 @@
    "land_city": "ירושלים",
    "is_deposit_publication": false
   },
+  "101-0833038": {
+   "land_status": "פרסום להפקדה בעיתונים",
+   "land_status_date": "2026-11-20",
+   "land_plan_id": 1057300,
+   "land_city": "ירושלים",
+   "is_deposit_publication": true
+  },
   "101-0834382": {
    "land_status": "פרסום לתוקף ברשומות",
    "land_status_date": "2021-08-04",
@@ -1122,6 +1129,55 @@
    "land_city": "ירושלים",
    "is_deposit_publication": false
   },
+  "101-0955450": {
+   "land_status": "פרסום לתוקף בעיתונים",
+   "land_status_date": "2024-06-21",
+   "land_plan_id": 1055145,
+   "land_city": "ירושלים",
+   "is_deposit_publication": false
+  },
+  "101-0960419": {
+   "land_status": "פרסום לתוקף בעיתונים",
+   "land_status_date": "2023-12-08",
+   "land_plan_id": 1054261,
+   "land_city": "ירושלים",
+   "is_deposit_publication": false
+  },
+  "101-0961151": {
+   "land_status": "החלטת אישור",
+   "land_status_date": "2025-12-09",
+   "land_plan_id": 1056291,
+   "land_city": "ירושלים",
+   "is_deposit_publication": false
+  },
+  "101-0962720": {
+   "land_status": "פרסום לתוקף ברשומות",
+   "land_status_date": "2024-12-01",
+   "land_plan_id": 1054405,
+   "land_city": "ירושלים",
+   "is_deposit_publication": false
+  },
+  "101-0968321": {
+   "land_status": "פרסום לתוקף בעיתונים",
+   "land_status_date": "2024-07-26",
+   "land_plan_id": 1054026,
+   "land_city": "ירושלים",
+   "is_deposit_publication": false
+  },
+  "101-0972554": {
+   "land_status": "פרסום לתוקף בעיתונים",
+   "land_status_date": "2024-05-31",
+   "land_plan_id": 1055011,
+   "land_city": "ירושלים",
+   "is_deposit_publication": false
+  },
+  "101-0973958": {
+   "land_status": "פרסום לתוקף בעיתונים",
+   "land_status_date": "2026-05-01",
+   "land_plan_id": 1055491,
+   "land_city": "ירושלים",
+   "is_deposit_publication": false
+  },
   "101-0987016": {
    "land_status": "פרסום לתוקף בעיתונים",
    "land_status_date": "2024-11-01",
@@ -1284,8 +1340,8 @@
    "is_deposit_publication": false
   },
   "101-1078476": {
-   "land_status": "החלטת אישור",
-   "land_status_date": "2026-08-16",
+   "land_status": "פרסום לתוקף ברשומות",
+   "land_status_date": "2026-12-16",
    "land_plan_id": 1056028,
    "land_city": "ירושלים",
    "is_deposit_publication": false
@@ -1310,6 +1366,13 @@
    "land_plan_id": 1055379,
    "land_city": "ירושלים",
    "is_deposit_publication": false
+  },
+  "101-1095330": {
+   "land_status": "פרסום להפקדה בעיתונים",
+   "land_status_date": "2026-10-30",
+   "land_plan_id": 1057243,
+   "land_city": "ירושלים",
+   "is_deposit_publication": true
   },
   "101-1106483": {
    "land_status": "פרסום לתוקף ברשומות",
@@ -1347,8 +1410,8 @@
    "is_deposit_publication": false
   },
   "101-1125970": {
-   "land_status": "החלטת אישור",
-   "land_status_date": "2026-07-07",
+   "land_status": "פרסום לתוקף ברשומות",
+   "land_status_date": "2026-12-16",
    "land_plan_id": 1056724,
    "land_city": "ירושלים",
    "is_deposit_publication": false
@@ -1380,13 +1443,6 @@
    "land_plan_id": 1056218,
    "land_city": "ירושלים",
    "is_deposit_publication": true
-  },
-  "101-1146505": {
-   "land_status": "פרסום לתוקף בעיתונים",
-   "land_status_date": "2026-03-19",
-   "land_plan_id": 1056171,
-   "land_city": "ירושלים",
-   "is_deposit_publication": false
   },
   "101-1150374": {
    "land_status": "פרסום לתוקף ברשומות",
@@ -1501,8 +1557,8 @@
    "is_deposit_publication": false
   },
   "101-1207158": {
-   "land_status": "החלטת אישור",
-   "land_status_date": "2026-08-04",
+   "land_status": "פרסום לתוקף בעיתונים",
+   "land_status_date": "2026-11-27",
    "land_plan_id": 1055180,
    "land_city": "ירושלים",
    "is_deposit_publication": false
@@ -1585,8 +1641,8 @@
    "is_deposit_publication": false
   },
   "101-1246404": {
-   "land_status": "החלטת אישור",
-   "land_status_date": "2026-01-25",
+   "land_status": "פרסום לתוקף ברשומות",
+   "land_status_date": "2026-11-09",
    "land_plan_id": 1056132,
    "land_city": "ירושלים",
    "is_deposit_publication": false
@@ -1633,6 +1689,13 @@
    "land_city": "ירושלים",
    "is_deposit_publication": true
   },
+  "101-1297548": {
+   "land_status": "פרסום להפקדה בעיתונים",
+   "land_status_date": "2026-12-17",
+   "land_plan_id": 1057359,
+   "land_city": "ירושלים",
+   "is_deposit_publication": true
+  },
   "101-1298728": {
    "land_status": "פרסום לתוקף בעיתונים",
    "land_status_date": "2026-07-17",
@@ -1648,18 +1711,18 @@
    "is_deposit_publication": false
   },
   "101-1301753": {
-   "land_status": "פרסום להפקדה בעיתונים",
-   "land_status_date": "2025-12-26",
+   "land_status": "החלטת אישור",
+   "land_status_date": "2026-10-29",
    "land_plan_id": 1056686,
    "land_city": "ירושלים",
-   "is_deposit_publication": true
+   "is_deposit_publication": false
   },
   "101-1307255": {
-   "land_status": "פרסום הפקדה ברשומות",
-   "land_status_date": "2025-11-30",
+   "land_status": "החלטת אישור",
+   "land_status_date": "2026-10-29",
    "land_plan_id": 1056616,
    "land_city": "ירושלים",
-   "is_deposit_publication": true
+   "is_deposit_publication": false
   },
   "101-1309061": {
    "land_status": "פרסום לתוקף בעיתונים",
@@ -1683,15 +1746,15 @@
    "is_deposit_publication": false
   },
   "101-1338425": {
-   "land_status": "פרסום להפקדה בעיתונים",
-   "land_status_date": "2026-06-26",
+   "land_status": "החלטת אישור",
+   "land_status_date": "2026-12-16",
    "land_plan_id": 1057020,
    "land_city": "ירושלים",
-   "is_deposit_publication": true
+   "is_deposit_publication": false
   },
   "101-1345420": {
-   "land_status": "החלטת אישור",
-   "land_status_date": "2026-07-22",
+   "land_status": "פרסום לתוקף ברשומות",
+   "land_status_date": "2026-11-23",
    "land_plan_id": 1056444,
    "land_city": "ירושלים",
    "is_deposit_publication": false
@@ -1711,11 +1774,11 @@
    "is_deposit_publication": false
   },
   "101-1350594": {
-   "land_status": "פרסום הפקדה לפי סעיף 106ב ברשומות",
-   "land_status_date": "2026-08-17",
+   "land_status": "פרסום לתוקף ברשומות",
+   "land_status_date": "2026-10-28",
    "land_plan_id": 1056431,
    "land_city": "ירושלים",
-   "is_deposit_publication": true
+   "is_deposit_publication": false
   },
   "101-1351147": {
    "land_status": "פרסום לתוקף בעיתונים",
@@ -1725,8 +1788,8 @@
    "is_deposit_publication": false
   },
   "101-1354356": {
-   "land_status": "החלטת אישור",
-   "land_status_date": "2026-10-14",
+   "land_status": "פרסום לתוקף בעיתונים",
+   "land_status_date": "2026-12-04",
    "land_plan_id": 1057017,
    "land_city": "ירושלים",
    "is_deposit_publication": false
@@ -1753,11 +1816,11 @@
    "is_deposit_publication": false
   },
   "101-1366053": {
-   "land_status": "פרסום להפקדה בעיתונים",
-   "land_status_date": "2026-08-14",
+   "land_status": "החלטת אישור",
+   "land_status_date": "2026-11-11",
    "land_plan_id": 1056055,
    "land_city": "ירושלים",
-   "is_deposit_publication": true
+   "is_deposit_publication": false
   },
   "101-1370881": {
    "land_status": "פרסום להפקדה בעיתונים",
@@ -1788,11 +1851,11 @@
    "is_deposit_publication": true
   },
   "101-1401348": {
-   "land_status": "פרסום להפקדה בעיתונים",
-   "land_status_date": "2025-12-26",
+   "land_status": "החלטת אישור",
+   "land_status_date": "2026-11-12",
    "land_plan_id": 1056687,
    "land_city": "ירושלים",
-   "is_deposit_publication": true
+   "is_deposit_publication": false
   },
   "101-1405729": {
    "land_status": "פרסום לתוקף בעיתונים",
@@ -1802,9 +1865,16 @@
    "is_deposit_publication": false
   },
   "101-1409366": {
-   "land_status": "פרסום הפקדה ברשומות",
-   "land_status_date": "2026-08-20",
+   "land_status": "פרסום להפקדה בעיתונים",
+   "land_status_date": "2026-11-13",
    "land_plan_id": 1057135,
+   "land_city": "ירושלים",
+   "is_deposit_publication": true
+  },
+  "101-1415090": {
+   "land_status": "פרסום להפקדה בעיתונים",
+   "land_status_date": "2026-11-06",
+   "land_plan_id": 1057280,
    "land_city": "ירושלים",
    "is_deposit_publication": true
   },
@@ -1837,11 +1907,11 @@
    "is_deposit_publication": false
   },
   "101-1443126": {
-   "land_status": "פרסום הפקדה ברשומות",
-   "land_status_date": "2026-06-16",
+   "land_status": "פרסום לתוקף בעיתונים",
+   "land_status_date": "2026-11-20",
    "land_plan_id": 1057002,
    "land_city": "ירושלים",
-   "is_deposit_publication": true
+   "is_deposit_publication": false
   },
   "101-1451699": {
    "land_status": "פרסום להפקדה בעיתונים",
@@ -1857,6 +1927,20 @@
    "land_city": "ירושלים",
    "is_deposit_publication": false
   },
+  "101-1462472": {
+   "land_status": "פרסום להפקדה בעיתונים",
+   "land_status_date": "2026-11-27",
+   "land_plan_id": 1057322,
+   "land_city": "ירושלים",
+   "is_deposit_publication": true
+  },
+  "101-1487560": {
+   "land_status": "פרסום להפקדה בעיתונים",
+   "land_status_date": "2026-10-30",
+   "land_plan_id": 1057252,
+   "land_city": "ירושלים",
+   "is_deposit_publication": true
+  },
   "101-1488261": {
    "land_status": "פרסום להפקדה בעיתונים",
    "land_status_date": "2026-10-09",
@@ -1871,12 +1955,26 @@
    "land_city": "ירושלים",
    "is_deposit_publication": false
   },
-  "101-1575943": {
+  "101-1549260": {
    "land_status": "פרסום להפקדה בעיתונים",
-   "land_status_date": "2026-06-26",
-   "land_plan_id": 1057023,
+   "land_status_date": "2026-10-30",
+   "land_plan_id": 1057256,
    "land_city": "ירושלים",
    "is_deposit_publication": true
+  },
+  "101-1551324": {
+   "land_status": "פרסום להפקדה בעיתונים",
+   "land_status_date": "2026-12-11",
+   "land_plan_id": 1057346,
+   "land_city": "ירושלים",
+   "is_deposit_publication": true
+  },
+  "101-1575943": {
+   "land_status": "החלטת אישור",
+   "land_status_date": "2026-11-12",
+   "land_plan_id": 1057023,
+   "land_city": "ירושלים",
+   "is_deposit_publication": false
   },
   "151-0347427": {
    "land_status": "פרסום לתוקף ברשומות",
